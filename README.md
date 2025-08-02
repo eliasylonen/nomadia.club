@@ -1,1 +1,1 @@
-# Workation retreats for the most kind and driven people
+# Weekend getaways for kind and driven couples
